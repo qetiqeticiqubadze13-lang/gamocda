@@ -111,4 +111,42 @@ Total 6 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
 To https://github.com/qetiqeticiqubadze13-lang/gamocda.git
  * [new branch]      master -> master
 branch 'master' set up to track 'origin/master'.
-PS C:\Users\4518\Desktop\gamocda2>                          
+PS C:\Users\4518\Desktop\gamocda2> git status               
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        README.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\4518\Desktop\gamocda2> git add .                                                                     
+PS C:\Users\4518\Desktop\gamocda2> git commit -m "added readme"    
+[master 311a66a] added readme
+ Committer: keti tsikubadze <@schools.emis.ge>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 114 insertions(+)
+ create mode 100644 README.md
+PS C:\Users\4518\Desktop\gamocda2> git branch                  
+* master
+PS C:\Users\4518\Desktop\gamocda2> git push -u origin master   
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 1.46 KiB | 1.46 MiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/qetiqeticiqubadze13-lang/gamocda.git
+   df2d49a..311a66a  master -> master
+branch 'master' set up to track 'origin/master'.
+PS C:\Users\4518\Desktop\gamocda2> 
